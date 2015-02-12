@@ -1,6 +1,7 @@
 ### Example
 
-`` User user = new User();
+`` 
+User user = new User();
                 user.setPassword(password);
                 user.setUsername(username);
 
