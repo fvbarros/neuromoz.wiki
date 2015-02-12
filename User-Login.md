@@ -1,6 +1,7 @@
 ### Example
 
-```User user = new User();
+```
+User user = new User();
  user.setPassword(password);
  user.setUsername(username);
  Cloud.login(user, new LoginListener() {
@@ -12,7 +13,8 @@
  public void error(String error) 
  // an error occurred
  }
- });```
+ });
+```
 
 
            
