@@ -1,6 +1,6 @@
 ### Example
 
-`    
+``    
                    Cloud.login(user, new LoginListener() {
                     @Override
                     public void success(User user) {
@@ -12,4 +12,4 @@
                         // an error occurred
                     }
                 });
-`
+
