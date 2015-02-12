@@ -1,7 +1,7 @@
 ### Example
 
 ` 
- user.setPassword(password);
+                user.setPassword(password);
                 user.setUsername(username);
                 Cloud.login(user, new LoginListener() {
                     @Override
