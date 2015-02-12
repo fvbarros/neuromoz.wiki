@@ -1,3 +1,3 @@
 ### Example
 
-`gfsdgd k;lsgdfffffffffffffffffffffffffffffffff`
+`User user = new User();`
