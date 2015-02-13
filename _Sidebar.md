@@ -1,2 +1,2 @@
 ### Cloud Api
-* [login](https://github.com/fvbarros/neuromoz/wiki/overview)
+* [Entity Structure](https://github.com/fvbarros/neuromoz/wiki/overview)
